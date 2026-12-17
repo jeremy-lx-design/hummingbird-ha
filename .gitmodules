@@ -1,3 +1,3 @@
 [submodule "protocol"]
 	path = protocol
-	url = ../hummingbird-protocol.git
+	url = https://gitlab.com/jeremy-lx-design1/hummingbird/hummingbird-protocol.git
