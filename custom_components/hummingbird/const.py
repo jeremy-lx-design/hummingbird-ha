@@ -1,0 +1,5 @@
+"""Constants for the Hummingbird integration."""
+DOMAIN = "hummingbird"
+CONF_TOKEN = "token"
+MANUFACTURER = "Hummingbird"
+MODEL = "8-channel PWM fan controller"

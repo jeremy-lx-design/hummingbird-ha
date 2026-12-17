@@ -1,0 +1,47 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Add a Hummingbird",
+        "description": "Home Assistant normally finds Hummingbirds on its own. If yours wasn't found, enter its address.",
+        "data": {"host": "Host"},
+        "data_description": {"host": "The board's IP address, or hummingbird-xxxx.local"}
+      },
+      "confirm": {
+        "title": "Pair {name}",
+        "description": "Click **Submit**, then press the **BOOT** button on {name} within {seconds} seconds. The channel lights chase while it waits."
+      },
+      "pair_timeout": {
+        "title": "No button press",
+        "description": "{name} wasn't paired: BOOT wasn't pressed in time. Click **Submit** to try again."
+      }
+    },
+    "progress": {
+      "press_boot": "Press the **BOOT** button on {name} now (within {seconds} seconds). The channel lights chase while it waits."
+    },
+    "error": {"cannot_connect": "Can't reach the board at that address."},
+    "abort": {
+      "already_configured": "This Hummingbird is already set up.",
+      "reauth_successful": "Paired again.",
+      "cannot_connect": "Lost contact with the board while pairing.",
+      "not_hummingbird": "That device isn't a Hummingbird."
+    }
+  },
+  "entity": {
+    "fan": {"fan": {"name": "Fan {channel}"}},
+    "sensor": {
+      "fan_speed": {"name": "Fan {channel} speed"},
+      "fan_duty": {"name": "Fan {channel} duty"},
+      "supply_voltage": {"name": "Supply voltage"},
+      "supply": {"name": "Supply", "state": {"unknown": "Unknown", "5v": "5 V (fans limited)", "12v": "12 V", "low": "Too low", "other": "Unexpected"}},
+      "wifi_signal": {"name": "Wi-Fi signal"}
+    },
+    "binary_sensor": {"fan_stalled": {"name": "Fan {channel} stalled"}},
+    "number": {
+      "target_speed": {"name": "Fan {channel} target speed"},
+      "led_brightness": {"name": "LED brightness"}
+    },
+    "switch": {"stealth": {"name": "Stealth mode"}}
+  }
+}

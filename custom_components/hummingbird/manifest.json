@@ -1,0 +1,14 @@
+{
+  "domain": "hummingbird",
+  "name": "Hummingbird",
+  "codeowners": ["@jeremy-lx-design"],
+  "config_flow": true,
+  "documentation": "https://github.com/jeremy-lx-design/hummingbird-ha",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/jeremy-lx-design/hummingbird-ha/issues",
+  "loggers": ["custom_components.hummingbird"],
+  "requirements": [],
+  "version": "0.1.0",
+  "zeroconf": ["_hummingbird._tcp.local."]
+}
