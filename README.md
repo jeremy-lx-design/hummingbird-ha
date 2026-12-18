@@ -47,3 +47,7 @@ Source: [GitLab](https://gitlab.com/jeremy-lx-design1/hummingbird/hummingbird-ha
 
 `pip install pytest-homeassistant-custom-component`, then `HB_HOST=<board ip> HB_ID=<board id> pytest tests`: config flow (zeroconf
 and manual) and every entity, against a real board. Without those variables the tests are skipped.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
